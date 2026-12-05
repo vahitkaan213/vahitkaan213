@@ -17,7 +17,7 @@
 - 🐧 Linux has been my daily OS for ~2 years: **SteamOS** on my main PC, **CachyOS** on my laptop, **Ubuntu Server** in my home lab (Ubuntu and Fedora before that)
 - 🏠 I run my own **home lab** — Docker, Portainer and Tailscale on Ubuntu Server
 - 🔌 I like building hardware: ESP32 boards, displays, USB devices and RGB lighting
-- 🏆 **HackYeah** (Kraków) 2024 & 2025 — in 2025 my team built *The Darkness in the Light*, a 2D dungeon crawler; regular at Warsaw tech meetups (Claude Code, GDG on Campus, Google for Startups)
+- 🏆 **HackYeah** (Kraków) 2024 & 2025 — in 2025 my team built *The Darkness in the Light*, a 2D dungeon crawler in Ren'Py (escape a dungeon floor by floor through branching paths and puzzles); regular at Warsaw tech meetups (Claude Code, GDG on Campus, Google for Startups)
 - 🌍 Turkish (native) · English (B2) · Polish (A2)
 
 ### Featured projects
