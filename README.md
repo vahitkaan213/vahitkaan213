@@ -31,10 +31,6 @@
 | [**ESP32-S3 USB Audio**](https://github.com/vahitkaan213/esp32-usb-audio) | Plug-and-play USB Audio Class microphone + speaker (48 kHz / 16-bit) | C++, TinyUSB, I²S |
 | [**ESP-NOW Control Unit**](https://github.com/vahitkaan213/esp-now-remote) | ESP32-C3 remote driving an ESP32-S3 display with under 2 ms latency | C++, ESP-NOW, LovyanGFX |
 
-<p align="center">
-  <a href="https://github.com/vahitkaan213/esp-ui-assistant"><img src="https://raw.githubusercontent.com/vahitkaan213/esp-ui-assistant/main/docs/screenshots/overview.png" width="900" alt="ESP UI pages captured from the device"></a>
-  <br><sub>ESP UI — real frames read from the device over USB</sub>
-</p>
 
 ### Tools I work with
 
