@@ -18,7 +18,7 @@
 - 🏠 I run my own **home lab** — Docker, Portainer and Tailscale on Ubuntu Server
 - 🔌 I like building hardware: ESP32 boards, displays, USB devices and RGB lighting
 - 🏆 **HackYeah** (Kraków) 2023 & 2025 — in 2025 my team built *The Darkness in the Light*, a 2D dungeon crawler in Ren'Py (escape a dungeon floor by floor through branching paths and puzzles); regular at Warsaw tech meetups (Claude Code, GDG on Campus, Google for Startups)
-- 🌍 Turkish (native) · English (B2) · Polish (A2)
+- 🌍 Turkish (native) · English (professional working proficiency) · Polish (beginner)
 
 ### Featured projects
 
