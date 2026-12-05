@@ -38,10 +38,10 @@
 
 ### Tools I work with
 
-**Networking & security** — TCP/IP, LAN/WAN, VLANs, static routing, Cisco Packet Tracer, iptables, nmap, Tailscale, SSH
-**Systems** — Linux, systemd, Bash, Docker, Portainer
-**Programming** — Python, C++ (Arduino-ESP32, PlatformIO), JavaScript, HTML/CSS
-**Embedded & AI** — ESP32-S3/C3, I²S, I²C, SPI, USB HID/UAC, ESP-NOW · Ollama, local LLMs, AI coding agents
+- **Networking & security** — TCP/IP, LAN/WAN, VLANs, static routing, Cisco Packet Tracer, iptables, nmap, Tailscale, SSH
+- **Systems** — Linux, systemd, Bash, Docker, Portainer
+- **Programming** — Python, C++ (Arduino-ESP32, PlatformIO), JavaScript, HTML/CSS
+- **Embedded & AI** — ESP32-S3/C3, I²S, I²C, SPI, USB HID/UAC, ESP-NOW · Ollama, local LLMs, AI coding agents
 
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
